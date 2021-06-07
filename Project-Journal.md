@@ -16,3 +16,7 @@ In more detail, I read the following articles/documentation pages:
 * [pip documentation - pip freeze](https://pip.pypa.io/en/latest/cli/pip_freeze/#pip-freeze)
 * [setup.py vs requirements.txt](https://caremad.io/posts/2013/07/setup-vs-requirement/)
 * [Installing packages using pip and virtual environments](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/)
+
+Commits: 
+* [Organised the repo's file system. Created local build enviroment. ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/f0fb94937b55290f8fe853a44b80bbdd1a6b2fee)
+* [Created requirements.txt ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/c98f3789d8c90e99886cb1e2a95d1c13c761c28f)
