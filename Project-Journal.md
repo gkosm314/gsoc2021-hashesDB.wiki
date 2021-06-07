@@ -6,3 +6,12 @@ This is a personal journal in which I will describe my journey through the Googl
 I will regularly add logs that briefly describe the project's progression.
 
 ## June 7, 2021
+
+Reviewed proper dependencies management in Python.
+In more detail, I read the following articles/documentation pages:
+* [       A non-magical introduction to Pip and Virtualenv for Python beginners ](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/)
+* [venv — Creation of virtual environments](https://docs.python.org/3/library/venv.html)
+* [The Package Dependency Blues](https://blog.miguelgrinberg.com/post/the-package-dependency-blues)
+* [pip documentation - pip freeze](https://pip.pypa.io/en/latest/cli/pip_freeze/#pip-freeze)
+* [setup.py vs requirements.txt](https://caremad.io/posts/2013/07/setup-vs-requirement/)
+* [Installing packages using pip and virtual environments](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/)
