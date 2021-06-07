@@ -8,6 +8,7 @@ I will regularly add logs that briefly describe the project's progression.
 ## June 7, 2021
 
 Reviewed proper dependencies management in Python.
+
 In more detail, I read the following articles/documentation pages:
 * [       A non-magical introduction to Pip and Virtualenv for Python beginners ](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/)
 * [venv — Creation of virtual environments](https://docs.python.org/3/library/venv.html)
