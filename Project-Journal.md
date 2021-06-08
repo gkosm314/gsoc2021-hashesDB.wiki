@@ -21,11 +21,11 @@ Commits:
 * [Organised the repo's file system. Created local build enviroment. ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/f0fb94937b55290f8fe853a44b80bbdd1a6b2fee)
 * [Created requirements.txt ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/c98f3789d8c90e99886cb1e2a95d1c13c761c28f)
 
-## June 7, 2021
+## June 8, 2021
 
-Began working on the "create" command.
+Began working on the _create_ command.
 
-Worked on the creation of the .db file and on the --overwrite flag.
+Worked on the creation of the .db file and on the _--overwrite_ flag.
 
 Commits:
 * [create.py - First Upload](https://github.com/gkosm314/gsoc2021-hashesDB/commit/b39498651c2f1ed486f02e9a90b6102f8003f3dd)
