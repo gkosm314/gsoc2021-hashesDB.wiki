@@ -27,6 +27,9 @@ Began working on the _create_ command.
 
 Worked on the creation of the .db file and on the _--overwrite_ flag.
 
+Related Issues:
+* [Implement "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/6)
+
 Commits:
 * [create.py - First Upload](https://github.com/gkosm314/gsoc2021-hashesDB/commit/b39498651c2f1ed486f02e9a90b6102f8003f3dd)
 * [Updated commands_draft.txt so that it includes --overwrite_flag ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1ef2451c2cec6cff5803341d9849e4be050b0e08)
@@ -37,6 +40,9 @@ Fixed a bug regarding file deletion on overwrite during the execution of the _cr
 
 Worked on database initialization.
 
+Related Issues:
+* [Implement "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/6)
+
 Commits:
 * [Fixed bug - changed os.remove() to remove()](https://github.com/gkosm314/gsoc2021-hashesDB/commit/e93d8febdcb0bed86381eaf365133ac98242e3e0)
 * [create.py - Create tables](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1bce13221af68c1c3955e9f0b94fdbee1733848a)
@@ -45,4 +51,9 @@ Commits:
 
 Specified foreign keys at the creation of the database schema.
 
+Related Issues:
+* [Implement "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/6)
+* [ Add foreign keys to the implementation of "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/12)
+
+Commits:
 * [create.py - Added foreign keys](https://github.com/gkosm314/gsoc2021-hashesDB/commit/87bf7cf317cf604b09308c102ba5a6ab773c18cc)
