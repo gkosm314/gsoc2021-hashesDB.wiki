@@ -35,7 +35,7 @@ Commits:
 
 Fixed a bug regarding file deletion on overwrite during the execution of the _create_ command with the _--overwrite_ flag.
 
-Worked on the database initialization.
+Worked on database initialization.
 
 Commits:
 * [Fixed bug - changed os.remove() to remove()](https://github.com/gkosm314/gsoc2021-hashesDB/commit/e93d8febdcb0bed86381eaf365133ac98242e3e0)
