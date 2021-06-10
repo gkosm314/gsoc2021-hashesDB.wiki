@@ -50,11 +50,12 @@ Commits:
 ## June 10, 2021
 
 Specified foreign keys at the creation of the database schema.
+
 Wrote docstrings and comments for create.py
 
 Related Issues:
 * [Implement "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/6)
-*  Add foreign keys to the implementation of "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/12)
+* [Add foreign keys to the implementation of "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/12)
 * [Add comments to "create" implementation](https://github.com/eellak/gsoc2021-hashesDB/issues/8)
 
 Commits:
