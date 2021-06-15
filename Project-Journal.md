@@ -9,8 +9,8 @@ I will regularly add logs that briefly describe the project's progression.
 
 Reviewed proper dependencies management in Python.
 
-In more detail, I read the following articles/documentation pages:
-* [       A non-magical introduction to Pip and Virtualenv for Python beginners ](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/)
+Articles/documentation pages:
+* [A non-magical introduction to Pip and Virtualenv for Python beginners](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/)
 * [venv — Creation of virtual environments](https://docs.python.org/3/library/venv.html)
 * [The Package Dependency Blues](https://blog.miguelgrinberg.com/post/the-package-dependency-blues)
 * [pip documentation - pip freeze](https://pip.pypa.io/en/latest/cli/pip_freeze/#pip-freeze)
@@ -51,7 +51,7 @@ Commits:
 
 Specified foreign keys at the creation of the database schema.
 
-Wrote docstrings and comments for create.py
+Wrote docstrings and comments for _create.py_
 
 Related Issues:
 * [Implement "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/6)
@@ -61,3 +61,12 @@ Related Issues:
 Commits:
 * [create.py - Added foreign keys](https://github.com/gkosm314/gsoc2021-hashesDB/commit/87bf7cf317cf604b09308c102ba5a6ab773c18cc)
 * [create.py - Added docstrings](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1e972a0389a46d98a0817dff75e8bf71a7f361a0)
+
+## June 11, 2021
+
+Read articles related to error-handling:
+
+Articles/documentation pages:
+* [Robust exception handling - Eli Bendersky's website](https://eli.thegreenplace.net/2008/08/21/robust-exception-handling)
+* [Re-raising Exceptions - Ian Bicking](https://www.ianbicking.org/blog/2007/09/re-raising-exceptions.html)
+* [A Comprehensive Guide to Handling Exceptions in Python](https://betterprogramming.pub/a-comprehensive-guide-to-handling-exceptions-in-python-7175f0ce81f7)
