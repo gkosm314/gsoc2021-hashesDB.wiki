@@ -11,7 +11,7 @@ I will regularly add logs that briefly describe the project's progression.
 
 Reviewed proper dependencies management in Python.
 
-Articles/documentation pages:
+__Articles/documentation pages__:
 * [A non-magical introduction to Pip and Virtualenv for Python beginners](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/)
 * [venv — Creation of virtual environments](https://docs.python.org/3/library/venv.html)
 * [The Package Dependency Blues](https://blog.miguelgrinberg.com/post/the-package-dependency-blues)
@@ -19,7 +19,7 @@ Articles/documentation pages:
 * [setup.py vs requirements.txt](https://caremad.io/posts/2013/07/setup-vs-requirement/)
 * [Installing packages using pip and virtual environments](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/)
 
-Important Commits: 
+__Important Commits__: 
 * [Organised the repo's file system. Created local build enviroment. ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/f0fb94937b55290f8fe853a44b80bbdd1a6b2fee)
 * [Created requirements.txt ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/c98f3789d8c90e99886cb1e2a95d1c13c761c28f)
 
@@ -29,10 +29,10 @@ Began working on the _create_ command.
 
 Worked on the creation of the .db file and on the _--overwrite_ flag.
 
-Related Issues:
+__Related Issues__:
 * [Implement "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/6)
 
-Important Commits:
+__Important Commits__:
 * [create.py - First Upload](https://github.com/gkosm314/gsoc2021-hashesDB/commit/b39498651c2f1ed486f02e9a90b6102f8003f3dd)
 * [Updated commands_draft.txt so that it includes --overwrite_flag ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1ef2451c2cec6cff5803341d9849e4be050b0e08)
 
@@ -42,10 +42,10 @@ Fixed a bug regarding file deletion on overwrite during the execution of the _cr
 
 Worked on database initialization.
 
-Related Issues:
+__Related Issues__:
 * [Implement "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/6)
 
-Important Commits:
+__Important Commits__:
 * [Fixed bug - changed os.remove() to remove()](https://github.com/gkosm314/gsoc2021-hashesDB/commit/e93d8febdcb0bed86381eaf365133ac98242e3e0)
 * [create.py - Create tables](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1bce13221af68c1c3955e9f0b94fdbee1733848a)
 
@@ -55,12 +55,12 @@ Specified foreign keys at the creation of the database schema.
 
 Wrote docstrings and comments for _create.py_
 
-Related Issues:
+__Related Issues__:
 * [Implement "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/6)
 * [Add foreign keys to the implementation of "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/12)
 * [Add comments to "create" implementation](https://github.com/eellak/gsoc2021-hashesDB/issues/8)
 
-Important Commits:
+__Important Commits__:
 * [create.py - Added foreign keys](https://github.com/gkosm314/gsoc2021-hashesDB/commit/87bf7cf317cf604b09308c102ba5a6ab773c18cc)
 * [create.py - Added docstrings](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1e972a0389a46d98a0817dff75e8bf71a7f361a0)
 
@@ -68,7 +68,7 @@ Important Commits:
 
 Read articles related to error-handling:
 
-Articles/documentation pages:
+__Articles/documentation pages__:
 * [Robust exception handling - Eli Bendersky's website](https://eli.thegreenplace.net/2008/08/21/robust-exception-handling)
 * [Re-raising Exceptions - Ian Bicking](https://www.ianbicking.org/blog/2007/09/re-raising-exceptions.html)
 * [A Comprehensive Guide to Handling Exceptions in Python](https://betterprogramming.pub/a-comprehensive-guide-to-handling-exceptions-in-python-7175f0ce81f7)
@@ -91,10 +91,10 @@ Began setting up an `App` class.
 
 Wrote `App().__init__()` and thought about the structure of said class
 
-Related Issues:
+__Related Issues__:
 * [Commands may be standalone](https://github.com/eellak/gsoc2021-hashesDB/issues/37)
 
-Important Commits:
+__Important Commits__:
 * [Extended commands so that they are stand-alone](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1100feeaea961fc9ba3da0fe8d8e6d59304f2838)
 * [Removed undo command, Added db_path_parameter to import/export commands](https://github.com/gkosm314/gsoc2021-hashesDB/commit/87b433012f90caf1b72ce59e557a9b1c37224c1a)
 * [Created class 'app' and began building its constructor. ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/fa1a48d3ed9bdff5389f11d7c840c4fb91739314)
@@ -111,11 +111,11 @@ Added `max_threads` initialization in `App().__init__`
 
 Filled `App.create()` so that it calls the create function from _create.py_.
 
-Related Issues:
+__Related Issues__:
 * [Implement "create" command](https://github.com/eellak/gsoc2021-hashesDB/issues/6)
 * [Initialize DB_INFORMATION table when the database is created](https://github.com/eellak/gsoc2021-hashesDB/issues/17)
 
-Important Commits:
+__Important Commits__:
 * [Changed app.py](https://github.com/gkosm314/gsoc2021-hashesDB/commit/2de4f4bfa18d92e9b8df0a70ce5eaaebca697c65)
 * [Initialization of DB_INFORMATION](https://github.com/gkosm314/gsoc2021-hashesDB/commit/f74c334f5343eeb333d34476d144b45f08f27686)
 * [Changed imports and added db initialization - create.py ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/6c2ae6cecd6bed0d23a44df2c5cda012852af3dd)
