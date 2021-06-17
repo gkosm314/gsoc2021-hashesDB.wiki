@@ -119,3 +119,13 @@ __Important Commits__:
 * [Changed app.py](https://github.com/gkosm314/gsoc2021-hashesDB/commit/2de4f4bfa18d92e9b8df0a70ce5eaaebca697c65)
 * [Initialization of DB_INFORMATION](https://github.com/gkosm314/gsoc2021-hashesDB/commit/f74c334f5343eeb333d34476d144b45f08f27686)
 * [Changed imports and added db initialization - create.py ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/6c2ae6cecd6bed0d23a44df2c5cda012852af3dd)
+
+### June 10, 2021
+
+Implemented _threads_ command.
+
+__Related Issues__:
+* [Implement "threads" command](https://github.com/eellak/gsoc2021-hashesDB/issues/11)
+
+__Important Commits__:
+* [Implemented threads command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/eb5582079e05b960f96e4d01dfc4d9bcdc4da39a)
