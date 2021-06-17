@@ -129,3 +129,4 @@ __Related Issues__:
 
 __Important Commits__:
 * [Implemented threads command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/eb5582079e05b960f96e4d01dfc4d9bcdc4da39a)
+* [Wrote docstring for App().threads() method](https://github.com/gkosm314/gsoc2021-hashesDB/commit/05434e25284223875060f028a33167e5e5e41ecd)
