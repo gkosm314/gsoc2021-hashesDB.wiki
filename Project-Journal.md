@@ -7,7 +7,7 @@ I will regularly add logs that briefly describe the project's progression.
 
 ## Week 1
 
-### June 7, 2021
+### Monday June 7, 2021
 
 Reviewed proper dependencies management in Python.
 
@@ -23,7 +23,7 @@ __Important Commits__:
 * [Organised the repo's file system. Created local build enviroment. ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/f0fb94937b55290f8fe853a44b80bbdd1a6b2fee)
 * [Created requirements.txt ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/c98f3789d8c90e99886cb1e2a95d1c13c761c28f)
 
-### June 8, 2021
+### Tuesday June 8, 2021
 
 Began working on the _create_ command.
 
@@ -36,7 +36,7 @@ __Important Commits__:
 * [create.py - First Upload](https://github.com/gkosm314/gsoc2021-hashesDB/commit/b39498651c2f1ed486f02e9a90b6102f8003f3dd)
 * [Updated commands_draft.txt so that it includes --overwrite_flag ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1ef2451c2cec6cff5803341d9849e4be050b0e08)
 
-### June 9, 2021
+### Wednesday June 9, 2021
 
 Fixed a bug regarding file deletion on overwrite during the execution of the _create_ command with the _--overwrite_ flag.
 
@@ -49,7 +49,7 @@ __Important Commits__:
 * [Fixed bug - changed os.remove() to remove()](https://github.com/gkosm314/gsoc2021-hashesDB/commit/e93d8febdcb0bed86381eaf365133ac98242e3e0)
 * [create.py - Create tables](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1bce13221af68c1c3955e9f0b94fdbee1733848a)
 
-### June 10, 2021
+### Thursday June 10, 2021
 
 Specified foreign keys at the creation of the database schema.
 
@@ -64,7 +64,7 @@ __Important Commits__:
 * [create.py - Added foreign keys](https://github.com/gkosm314/gsoc2021-hashesDB/commit/87bf7cf317cf604b09308c102ba5a6ab773c18cc)
 * [create.py - Added docstrings](https://github.com/gkosm314/gsoc2021-hashesDB/commit/1e972a0389a46d98a0817dff75e8bf71a7f361a0)
 
-### June 11, 2021
+### Friday June 11, 2021
 
 Read articles related to error-handling:
 
