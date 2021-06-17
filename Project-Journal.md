@@ -120,7 +120,7 @@ __Important Commits__:
 * [Initialization of DB_INFORMATION](https://github.com/gkosm314/gsoc2021-hashesDB/commit/f74c334f5343eeb333d34476d144b45f08f27686)
 * [Changed imports and added db initialization - create.py ](https://github.com/gkosm314/gsoc2021-hashesDB/commit/6c2ae6cecd6bed0d23a44df2c5cda012852af3dd)
 
-### June 10, 2021
+### June 17, 2021
 
 Implemented _threads_ command.
 
