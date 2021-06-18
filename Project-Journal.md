@@ -130,3 +130,13 @@ __Related Issues__:
 __Important Commits__:
 * [Implemented threads command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/eb5582079e05b960f96e4d01dfc4d9bcdc4da39a)
 * [Wrote docstring for App().threads() method](https://github.com/gkosm314/gsoc2021-hashesDB/commit/05434e25284223875060f028a33167e5e5e41ecd)
+
+### June 18, 2021
+
+Implemented _status_ command.
+
+__Related Issues__:
+* [Implement "status" command](https://github.com/eellak/gsoc2021-hashesDB/issues/22)
+
+__Important Commits__:
+* [Implemented status command](https://github.com/eellak/gsoc2021-hashesDB/commit/a379363c04fd6dd4723149f23cba17275b393a56)
