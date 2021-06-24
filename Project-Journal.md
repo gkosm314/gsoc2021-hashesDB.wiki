@@ -140,3 +140,35 @@ __Related Issues__:
 
 __Important Commits__:
 * [Implemented status command](https://github.com/eellak/gsoc2021-hashesDB/commit/a379363c04fd6dd4723149f23cba17275b393a56)
+
+## Week 3
+
+### June 21, 2021
+
+Implemented _about_ command 
+
+__Related Issues__:
+* [Implement "about" command](https://github.com/eellak/gsoc2021-hashesDB/issues/9)
+
+__Important Commits__:
+* [Implemented about command](https://github.com/eellak/gsoc2021-hashesDB/commit/a379363c04fd6dd4723149f23cba17275b393a56)
+
+### June 22, 2021
+
+Enhanced _initialize_database.py_ so that the HASH_FUNCTION table is populated with the appropriate data immediately after the creation of the database. More scan codes will be added once the _scan_ command is finished.
+
+__Related Issues__:
+* [Initialize SCAN_CODE table when the database is created](https://github.com/eellak/gsoc2021-hashesDB/issues/19)
+
+__Important Commits__:
+* [Initialize SCAN_CODE table when the database is created.](https://github.com/gkosm314/gsoc2021-hashesDB/commit/825b45e81dc3ac6abba5f74f427fd53262ed8ff4)
+
+### June 24, 2021
+
+Enhanced _initialize_database.py_ so that the HASH_FUNCTION table is populated with the appropriate data immediately after the creation of the database.
+
+__Related Issues__:
+* [Initialize HASH_FUNCTION table when the database is created](https://github.com/eellak/gsoc2021-hashesDB/issues/20)
+
+__Important Commits__:
+* [Initialize HASH_FUNCTION table when the database is created](https://github.com/gkosm314/gsoc2021-hashesDB/commit/d04ebd0b41c5cb08ecf4d9f0995c70e2bda2b7a5)
