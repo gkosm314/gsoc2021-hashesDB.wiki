@@ -172,3 +172,13 @@ __Related Issues__:
 
 __Important Commits__:
 * [Initialize HASH_FUNCTION table when the database is created](https://github.com/gkosm314/gsoc2021-hashesDB/commit/d04ebd0b41c5cb08ecf4d9f0995c70e2bda2b7a5)
+
+### June 25, 2021
+Wrote several comments in the discussions related to a number of issues that were ready to close, describing how they were resolved.
+Made changes to the `App.status()` method in order to close the related issue.
+
+__Related Issues__:
+* [Implement "status" command](https://github.com/eellak/gsoc2021-hashesDB/issues/22)
+
+__Important Commits__:
+* [app.py - Imported os.getcwd](https://github.com/gkosm314/gsoc2021-hashesDB/commit/c92eb825b5ee81c71297f8f41e6f64b86084fad6)
