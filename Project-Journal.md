@@ -175,6 +175,7 @@ __Important Commits__:
 
 ### June 25, 2021
 Wrote several comments in the discussions related to a number of issues that were ready to close, describing how they were resolved.
+
 Made changes to the `App.status()` method in order to close the related issue.
 
 __Related Issues__:
