@@ -183,3 +183,16 @@ __Related Issues__:
 
 __Important Commits__:
 * [app.py - Imported os.getcwd](https://github.com/gkosm314/gsoc2021-hashesDB/commit/c92eb825b5ee81c71297f8f41e6f64b86084fad6)
+
+## Week 4
+
+### June 28, 2021
+
+Started working on the `dbinfo`,`use`,`unuse`,`save`,`rollback`
+
+__Related Issues__:
+* [Implement "dbinfo" command](https://github.com/eellak/gsoc2021-hashesDB/issues/14)
+* [Implement "use" command](https://github.com/eellak/gsoc2021-hashesDB/issues/23)
+* [Implement "unuse" command](https://github.com/eellak/gsoc2021-hashesDB/issues/24)
+* [Implement "save" command](https://github.com/eellak/gsoc2021-hashesDB/issues/25)
+* [Implement "rollback" command](https://github.com/eellak/gsoc2021-hashesDB/issues/26)
