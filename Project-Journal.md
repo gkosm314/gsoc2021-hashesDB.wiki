@@ -188,7 +188,7 @@ __Important Commits__:
 
 ### June 28, 2021
 
-Started working on the `dbinfo`,`use`,`unuse`,`save`,`rollback`
+Started working on the _dbinfo_, _use_, _unuse_, _save_, _rollback_
 
 __Related Issues__:
 * [Implement "dbinfo" command](https://github.com/eellak/gsoc2021-hashesDB/issues/14)
@@ -196,3 +196,6 @@ __Related Issues__:
 * [Implement "unuse" command](https://github.com/eellak/gsoc2021-hashesDB/issues/24)
 * [Implement "save" command](https://github.com/eellak/gsoc2021-hashesDB/issues/25)
 * [Implement "rollback" command](https://github.com/eellak/gsoc2021-hashesDB/issues/26)
+
+__Important Commits__:
+* [Do not create an uninitialized .db file if the creation of a new database fails](https://github.com/eellak/gsoc2021-hashesDB/issues/44)
