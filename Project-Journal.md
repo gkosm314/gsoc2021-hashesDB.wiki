@@ -201,4 +201,4 @@ __Related Issues__:
 * [Do not create an uninitialized .db file if the creation of a new database fails](https://github.com/eellak/gsoc2021-hashesDB/issues/44)
 
 __Important Commits__:
-* [Fixed issue #44](https://github.com/eellak/gsoc2021-hashesDB/issues/44)
+* [Fixed issue eellak#44](https://github.com/gkosm314/gsoc2021-hashesDB/commit/706399de3906a1093ea3e80b97e3276b7085e13d)
