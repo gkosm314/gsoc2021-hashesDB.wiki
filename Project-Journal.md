@@ -198,6 +198,7 @@ __Related Issues__:
 * [Implement "unuse" command](https://github.com/eellak/gsoc2021-hashesDB/issues/24)
 * [Implement "save" command](https://github.com/eellak/gsoc2021-hashesDB/issues/25)
 * [Implement "rollback" command](https://github.com/eellak/gsoc2021-hashesDB/issues/26)
+* [Do not create an uninitialized .db file if the creation of a new database fails](https://github.com/eellak/gsoc2021-hashesDB/issues/44)
 
 __Important Commits__:
-* [Do not create an uninitialized .db file if the creation of a new database fails](https://github.com/eellak/gsoc2021-hashesDB/issues/44)
+* [Fixed issue #44](https://github.com/eellak/gsoc2021-hashesDB/issues/44)
