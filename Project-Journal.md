@@ -190,6 +190,8 @@ __Important Commits__:
 
 Started working on the _dbinfo_, _use_, _unuse_, _save_, _rollback_
 
+Fixed issue #44
+
 __Related Issues__:
 * [Implement "dbinfo" command](https://github.com/eellak/gsoc2021-hashesDB/issues/14)
 * [Implement "use" command](https://github.com/eellak/gsoc2021-hashesDB/issues/23)
