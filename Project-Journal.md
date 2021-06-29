@@ -163,6 +163,10 @@ __Related Issues__:
 __Important Commits__:
 * [Initialize SCAN_CODE table when the database is created.](https://github.com/gkosm314/gsoc2021-hashesDB/commit/825b45e81dc3ac6abba5f74f427fd53262ed8ff4)
 
+### June 23, 2021
+
+Studied SQLAlchemy ORM documentation and tutorials
+
 ### June 24, 2021
 
 Enhanced _initialize_database.py_ so that the HASH_FUNCTION table is populated with the appropriate data immediately after the creation of the database.
