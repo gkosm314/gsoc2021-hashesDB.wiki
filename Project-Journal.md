@@ -202,3 +202,10 @@ __Related Issues__:
 
 __Important Commits__:
 * [Fixed issue eellak#44](https://github.com/gkosm314/gsoc2021-hashesDB/commit/706399de3906a1093ea3e80b97e3276b7085e13d)
+
+### June 29, 2021
+
+Declare mapping between classes and tables. These classes will be used by the SQLAlchemy ORM.
+
+__Important Commits__:
+* [table_classes.py - Created classes representing instances of each table](https://github.com/gkosm314/gsoc2021-hashesDB/commit/9fe5a5da87dc1ce68f4a3833af4e0357f9cd0a3e)
