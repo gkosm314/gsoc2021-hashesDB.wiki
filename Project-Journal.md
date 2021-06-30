@@ -225,7 +225,7 @@ __Important Commits__:
 
 ### June 25, 2021
 
-Added xxhash python library to requirements.txt
+Installed [xxhash python library](https://pypi.org/project/xxhash/)
 
 __Important Commits__:
 * [Added xxhash python library to requirements.txt](https://github.com/gkosm314/gsoc2021-hashesDB/commit/bbc836062544672abfe789223d2c1276b04f8892)
