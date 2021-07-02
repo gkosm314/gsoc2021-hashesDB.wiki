@@ -223,9 +223,19 @@ __Related Issues__:
 __Important Commits__:
 * [table_classes.py - Created classes representing instances of each table](https://github.com/gkosm314/gsoc2021-hashesDB/commit/9fe5a5da87dc1ce68f4a3833af4e0357f9cd0a3e)
 
-### June 25, 2021
+### June 30, 2021
 
 Installed [xxhash](https://pypi.org/project/xxhash/) python library
 
 __Important Commits__:
 * [Added xxhash python library to requirements.txt](https://github.com/gkosm314/gsoc2021-hashesDB/commit/bbc836062544672abfe789223d2c1276b04f8892)
+
+### July 1, 2021
+
+Wrote comments for some pieces of code that had been left without comments.
+
+Rewrote and significantly expanded docstrings so that all docstrings follow the same pattern.
+
+Began working on some changes so that the whole project follows SQLAlchemy ORM, since some parts were initially written in SQLAlchemy Core.
+
+Conitnued working on the _dbinfo_, _use_, _unuse_, _save_ and _rollback_ commands.
