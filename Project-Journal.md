@@ -239,3 +239,39 @@ Rewrote and significantly expanded docstrings so that all docstrings follow the 
 Began working on some changes so that the whole project follows SQLAlchemy ORM, since some parts were initially written in SQLAlchemy Core.
 
 Conitnued working on the _dbinfo_, _use_, _unuse_, _save_ and _rollback_ commands.
+
+### July 3, 2021
+
+Commited the changes I've been working at during this week. This changes include:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Implementation of the dbinfo, use, unuse, exit, save, rollback and clear commands.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Making necessary changes so that the project uses SQLAlchemyORM instead of SQLAlchemy Core from now on.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Building two classes (Db and NoDb) that provide an interface to modify the currently used database.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Changing the code so that the aforementioned interface is utilized.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-More detailed docstrings for every function/method written so far.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Added new comments to improve code readability.
+
+__Related Issues__:
+* [Implement "dbinfo" command](https://github.com/eellak/gsoc2021-hashesDB/issues/14)
+* [Implement "use" command](https://github.com/eellak/gsoc2021-hashesDB/issues/23)
+* [Implement "unuse" command](https://github.com/eellak/gsoc2021-hashesDB/issues/24)
+* [Implement "save" command](https://github.com/eellak/gsoc2021-hashesDB/issues/25)
+* [Implement "rollback" command](https://github.com/eellak/gsoc2021-hashesDB/issues/26)
+* [Implement "clear" command](https://github.com/eellak/gsoc2021-hashesDB/issues/27)
+
+__Important Commits__:
+* [Update app.py](https://github.com/gkosm314/gsoc2021-hashesDB/commit/c680cdc9b42ab8d105042bfb70c8303487624737)
+* [Add files via upload](https://github.com/gkosm314/gsoc2021-hashesDB/commit/faeaa3416c03d6c76a55fed10b39fa26cb50c2ae)
+* [initialize_database.py - Use SQLAlchemyORM](https://github.com/gkosm314/gsoc2021-hashesDB/commit/f3f36e74162a8b1334f31ba4515312ba2a3f2ff7)
+* [Uploaded db.py](https://github.com/gkosm314/gsoc2021-hashesDB/commit/3215a466c63980833aa35639a1a25ab22695c79e)
+* [Implement dbinfo command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/bec95890631678c8334eab003e1d2b5538c0cabd)
+* [Implement use command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/72f2bd8f7c726f85387df646b019572fe83c0442)
+* [Implement unuse command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/b36740dfeebfcdd9aedf387e50dc296ba010d259)
+* [Implement save command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/ad5d5c60c40b27f198e295662537f07033693647)
+* [Implement rollback command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/add78ca0c6b07d53c6c9d4833c59aa084bade351)
+* [Implement clear command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/d973ee93ac1f049b6a0b2bdbd49727953976cdba)
