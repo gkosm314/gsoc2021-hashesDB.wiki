@@ -275,3 +275,8 @@ __Important Commits__:
 * [Implement save command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/ad5d5c60c40b27f198e295662537f07033693647)
 * [Implement rollback command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/add78ca0c6b07d53c6c9d4833c59aa084bade351)
 * [Implement clear command](https://github.com/gkosm314/gsoc2021-hashesDB/commit/d973ee93ac1f049b6a0b2bdbd49727953976cdba)
+
+
+## Week 5
+
+### July 6, 2021
