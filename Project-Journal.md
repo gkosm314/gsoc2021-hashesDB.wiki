@@ -280,3 +280,5 @@ __Important Commits__:
 ## Week 5
 
 ### July 6, 2021
+
+Started working at the 'scan' command.
