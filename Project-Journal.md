@@ -5,6 +5,11 @@ This is a personal journal in which I will describe my journey through the Googl
 
 I will regularly add logs that briefly describe the project's progression.
 
+## Table of Contents
+1. [Week 1](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-1)
+1. [Week 1](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-1)
+1. [Week 1](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-1)
+
 ## Week 1
 
 ### June 7, 2021
