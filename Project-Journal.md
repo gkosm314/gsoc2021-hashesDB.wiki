@@ -282,3 +282,7 @@ __Important Commits__:
 ### July 6, 2021
 
 Started working at the 'scan' command.
+
+### July 7, 2021
+
+Continued working at the 'scan' command.
