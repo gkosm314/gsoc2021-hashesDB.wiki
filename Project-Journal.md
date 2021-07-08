@@ -283,6 +283,12 @@ __Important Commits__:
 
 Started working at the 'scan' command.
 
+__Related Issues__:
+* [Implement "scan" command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
+
 ### July 7, 2021
 
 Continued working at the 'scan' command.
+
+__Related Issues__:
+* [Implement "scan" command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
