@@ -7,8 +7,10 @@ I will regularly add logs that briefly describe the project's progression.
 
 ## Table of Contents
 1. [Week 1](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-1)
-1. [Week 1](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-1)
-1. [Week 1](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-1)
+2. [Week 2](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-2)
+3. [Week 3](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-3)
+4. [Week 4](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-4)
+5. [Week 5](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-5)
 
 ## Week 1
 
