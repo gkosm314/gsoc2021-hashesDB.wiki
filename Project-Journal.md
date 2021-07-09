@@ -1,9 +1,7 @@
 # Project Journal
 Hello!
 
-This is a personal journal in which I will describe my journey through the Google Summer of Code 2021 program. 
-
-I will regularly add logs that briefly describe the project's progression. In this way it will be easier to keep track of the project's progress.
+This is a personal journal in which I will describe my journey through the Google Summer of Code 2021 program. I will regularly add logs that briefly describe the project's progression. In this way it will be easier to keep track of the project's progress.
 
 During Weeks 1-5 I will have to split my time between studying my semester exams and working on my project for the Google Summer of Code program. After discussion with my mentor, we agreed on a flexible work schedule that allows me to both make progress in a steady pace and maintain a reasonable exam performance. We plan on compensating for any lost progress by working more during Weeks 6-10.
 
