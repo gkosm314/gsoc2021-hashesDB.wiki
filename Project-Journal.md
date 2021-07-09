@@ -5,7 +5,7 @@ This is a personal journal in which I will describe my journey through the Googl
 
 I will regularly add logs that briefly describe the project's progression. In this way it will be easier to keep track of the project's progress.
 
-During Weeks 1-5 I will have to split my time between studying for my semester exams and working on my project for the Google Summer of Code program. After discussion with my mentor, we agreed on a flexible work schedule that allows me to both make progress in a steady pace and maintain a reasonable exam performance. We plan on compensating for any lost progress by working more during Weeks 6-10.
+During Weeks 1-5 I will have to split my time between studying for my semester exams and working on my project for the Google Summer of Code program. After discussion with my mentor, we agreed on a flexible work schedule that allows me to both make progress in a steady pace and maintain a reasonable exam performance. We plan on compensating for any lost progress by working more during Weeks 6-10 (approx. 30 hours/week).
 
 ## Table of Contents
 1. [Week 1](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-1)
