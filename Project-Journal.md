@@ -286,6 +286,8 @@ __Important Commits__:
 
 ## Week 5
 
+_**Note: This week was the final week of my semester exams. Therefore, I faced some time management difficulties. For this reason, the project did not advance as far as I planned this week.**_
+
 ### July 6, 2021
 
 Started reading articles online related to the implementation of the 'scan' command.
@@ -302,7 +304,7 @@ __Related Issues__:
 
 ### July 9, 2021
 
-Uploaded the code I have written so far regarding the scan command
+Uploaded the code I have written so far regarding the scan command.
 
 __Related Issues__:
 * [Implement "scan" command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
