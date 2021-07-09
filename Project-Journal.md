@@ -288,14 +288,25 @@ __Important Commits__:
 
 ### July 6, 2021
 
-Started working at the 'scan' command.
+Started reading articles online related to the implementation of the 'scan' command.
 
 __Related Issues__:
 * [Implement "scan" command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
 
 ### July 7, 2021
 
-Continued working at the 'scan' command.
+Started working at the 'scan' command.
 
 __Related Issues__:
 * [Implement "scan" command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
+
+### July 9, 2021
+
+Uploaded the code I have written so far regarding the scan command
+
+__Related Issues__:
+* [Implement "scan" command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
+
+__Important Commits__:
+* [app.py - Introduced scan method for the App() class](https://github.com/gkosm314/gsoc2021-hashesDB/commit/68ab7dfec7eaaef176262d713c8b716e4676f15c)
+* [db.py - Introduced scan method for the Db() and NoDb() classes](https://github.com/gkosm314/gsoc2021-hashesDB/commit/e18ea59206d7c1b9c711f0f7039903565d1da1fa)
