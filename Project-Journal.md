@@ -5,6 +5,8 @@ This is a personal journal in which I will describe my journey through the Googl
 
 I will regularly add logs that briefly describe the project's progression.
 
+During Weeks 1-5 I will have to combine my semester exams with the 
+
 ## Table of Contents
 1. [Week 1](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-1)
 2. [Week 2](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-2)
@@ -286,7 +288,7 @@ __Important Commits__:
 
 ## Week 5
 
-_**Note: This week was the final week of my semester exams. Therefore, I faced some time management difficulties. For this reason, the project did not advance as far as I planned this week.**_
+_**Note: This week was the final week of my semester exams. Therefore, I faced some time management difficulties. For this reason, I did not reach my goals for this week.**_
 
 ### July 6, 2021
 
