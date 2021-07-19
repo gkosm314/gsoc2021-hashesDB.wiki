@@ -13,6 +13,7 @@ During Weeks 1-5 I will have to split my time between studying for my semester e
 3. [Week 3](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-3)
 4. [Week 4](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-4)
 5. [Week 5](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-5)
+6. [Week 6](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-6)
 
 ## Week 1
 
@@ -314,3 +315,46 @@ __Related Issues__:
 __Important Commits__:
 * [app.py - Introduced scan method for the App() class](https://github.com/gkosm314/gsoc2021-hashesDB/commit/68ab7dfec7eaaef176262d713c8b716e4676f15c)
 * [db.py - Introduced scan method for the Db() and NoDb() classes](https://github.com/gkosm314/gsoc2021-hashesDB/commit/e18ea59206d7c1b9c711f0f7039903565d1da1fa)
+
+## Week 6
+
+### July 13, 2021
+
+Wrote documentation for the database schema
+
+__Related Issues__:
+* [Create database schema](https://github.com/eellak/gsoc2021-hashesDB/issues/1)
+* [Write documentation for the database schema](https://github.com/eellak/gsoc2021-hashesDB/issues/2)
+
+__Important Commits__:
+* [Uploaded .txt file which documents the schema of the hashesDB database](https://github.com/eellak/gsoc2021-hashesDB/pull/66/commits/c2c891619ab6bd5bf1bb976e2c3c2ccbaf2a567c)
+
+### July 14, 2021
+
+Implemented schema() method for the App class
+
+__Related Issues__:
+* [Implement "schema" command](https://github.com/eellak/gsoc2021-hashesDB/issues/16)
+
+__Important Commits__:
+* [Implemented schema() method for the App class](https://github.com/eellak/gsoc2021-hashesDB/pull/66/commits/c933efaee924f1da8d345f3147d8d34b0e5438fa)
+
+### July 15, 2021
+
+Defined relationships mapping using SQLAlchemy ORM's `.relationship()` method
+
+__Related Issues__:
+* [Define related objects in the table_classes.py file](https://github.com/eellak/gsoc2021-hashesDB/issues/21)
+
+__Important Commits__:
+* [Defined relationships mapping/Made minor changes to the schema](https://github.com/eellak/gsoc2021-hashesDB/pull/66/commits/7cf96217f3e4cc2cd82eb22016ab3e8839991b8a)
+
+### July 16, 2021
+
+Completed function that checks if a database is a hashesDB database.
+
+__Related Issues__:
+* [Check that the database the user wants to use is a hashesDB database](https://github.com/eellak/gsoc2021-hashesDB/issues/21)
+
+__Important Commits__:
+* [Fixes issue eellak#21](https://github.com/gkosm314/gsoc2021-hashesDB/commit/fb90ea7f78cb8f2393a562a728d5e1cd6d616fe3)
