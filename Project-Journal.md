@@ -14,7 +14,7 @@ During Weeks 1-5 I will have to split my time between studying for my semester e
 4. [Week 4](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-4)
 5. [Week 5](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-5)
 6. [Week 6](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-6)
-7. [Week 6](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-7)
+7. [Week 7](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-7)
 
 ## Week 1
 
@@ -359,3 +359,11 @@ __Related Issues__:
 
 __Important Commits__:
 * [Fixes issue eellak#21](https://github.com/gkosm314/gsoc2021-hashesDB/commit/fb90ea7f78cb8f2393a562a728d5e1cd6d616fe3)
+
+## Week 7
+
+### July 19, 2021
+
+__Related Issues__:
+
+__Important Commits__:
