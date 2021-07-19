@@ -364,6 +364,12 @@ __Important Commits__:
 
 ### July 19, 2021
 
+__Articles/documentation pages__:
+* [argparse — Parser for command-line options, arguments and sub-commands](https://docs.python.org/3/library/argparse.html)
+* [Argparse Tutorial](https://docs.python.org/3/howto/argparse.html)
+* [How to Build Command Line Interfaces in Python With argparse](https://realpython.com/command-line-interfaces-python-argparse/)
+* [Learn Enough Python to be Useful: argparse](https://towardsdatascience.com/learn-enough-python-to-be-useful-argparse-e482e1764e05)
+
 __Related Issues__:
 
 __Important Commits__:
