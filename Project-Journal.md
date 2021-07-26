@@ -435,5 +435,9 @@ __Articles/documentation pages__:
 * [PyYAML Documentation](https://pyyaml.org/wiki/PyYAMLDocumentation)
 
 __Related Issues__:
-* [Defining an App object with a parameter](https://github.com/eellak/gsoc2021-hashesDB/issues/72)
-* [Defining an App object with a parameter](https://github.com/eellak/gsoc2021-hashesDB/issues/72)
+* [Work on [-o output_parameter] parameter](https://github.com/eellak/gsoc2021-hashesDB/issues/29)
+* [Implement output in TXT format](https://github.com/eellak/gsoc2021-hashesDB/issues/30)
+* [Implement output in CSV format](https://github.com/eellak/gsoc2021-hashesDB/issues/31)
+* [Implement output in JSON format](https://github.com/eellak/gsoc2021-hashesDB/issues/32)
+* [Implement output in YAML format](https://github.com/eellak/gsoc2021-hashesDB/issues/33)
+* [Implement output in XML format](https://github.com/eellak/gsoc2021-hashesDB/issues/34)
