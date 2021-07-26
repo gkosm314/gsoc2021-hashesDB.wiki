@@ -433,3 +433,7 @@ __Articles/documentation pages__:
 * [YAML Tutorial Quick Start: A Simple File](https://www.cloudbees.com/blog/yaml-tutorial-everything-you-need-get-started)
 * [Reading and Writing YAML to a File in Python](https://stackabuse.com/reading-and-writing-yaml-to-a-file-in-python)
 * [PyYAML Documentation](https://pyyaml.org/wiki/PyYAMLDocumentation)
+
+__Related Issues__:
+* [Defining an App object with a parameter](https://github.com/eellak/gsoc2021-hashesDB/issues/72)
+* [Defining an App object with a parameter](https://github.com/eellak/gsoc2021-hashesDB/issues/72)
