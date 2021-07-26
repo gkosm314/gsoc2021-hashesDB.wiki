@@ -375,13 +375,15 @@ __Articles/documentation pages__:
 Began working on the argument parser.
 
 __Related Issues__:
-* [Implement "help" command](https://github.com/eellak/gsoc2021-hashesDB/issues/13)
-* [Implement "help" command](https://github.com/eellak/gsoc2021-hashesDB/issues/13)
+* [Describe the commands](https://github.com/eellak/gsoc2021-hashesDB/issues/3)
+* [Write documentation for the commands](https://github.com/eellak/gsoc2021-hashesDB/issues/4)
+* [Commands may be standalone](https://github.com/eellak/gsoc2021-hashesDB/issues/37)
+* [command line options](https://github.com/eellak/gsoc2021-hashesDB/issues/65)
 * [Implement "help" command](https://github.com/eellak/gsoc2021-hashesDB/issues/13)
 * [Implement the argument parser](https://github.com/eellak/gsoc2021-hashesDB/issues/69)
 
 __Important Commits__:
-
+* [Completed commands description](https://github.com/eellak/gsoc2021-hashesDB/pull/78/commits/e898bfc47182dcf0877b3f6d8ecaa03f4c476f3f)
 
 ### July 21, 2021
 
