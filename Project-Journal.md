@@ -430,3 +430,6 @@ __Articles/documentation pages__:
 * [Reading and Writing CSV Files in Python](https://realpython.com/python-csv/)
 * [json — JSON encoder and decoder](https://docs.python.org/3/library/json.html)
 * [Working With JSON Data in Python](https://realpython.com/python-json/)
+* [YAML Tutorial Quick Start: A Simple File](https://www.cloudbees.com/blog/yaml-tutorial-everything-you-need-get-started)
+* [Reading and Writing YAML to a File in Python](https://stackabuse.com/reading-and-writing-yaml-to-a-file-in-python)
+* [PyYAML Documentation](https://pyyaml.org/wiki/PyYAMLDocumentation)
