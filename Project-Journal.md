@@ -15,6 +15,7 @@ During Weeks 1-5 I will have to split my time between studying for my semester e
 5. [Week 5](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-5)
 6. [Week 6](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-6)
 7. [Week 7](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-7)
+8. [Week 8](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-8)
 
 ## Week 1
 
