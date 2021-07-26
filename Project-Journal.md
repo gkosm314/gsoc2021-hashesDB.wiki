@@ -419,3 +419,13 @@ __Related Issues__:
 
 __Important Commits__:
 * [Fixes issue #72](https://github.com/eellak/gsoc2021-hashesDB/pull/73/commits/be1d9db454bdd2dcc369688f3dbdf7b9a98a70e5)
+
+## Week 8
+
+### July 26, 2021
+
+__Articles/documentation pages__:
+* [csv — CSV File Reading and Writing](https://docs.python.org/3/library/csv.html)
+* [Reading and Writing CSV Files in Python](https://realpython.com/python-csv/)
+* [json — JSON encoder and decoder](https://docs.python.org/3/library/json.html)
+* [Working With JSON Data in Python](https://realpython.com/python-json/)
