@@ -370,6 +370,50 @@ __Articles/documentation pages__:
 * [How to Build Command Line Interfaces in Python With argparse](https://realpython.com/command-line-interfaces-python-argparse/)
 * [Learn Enough Python to be Useful: argparse](https://towardsdatascience.com/learn-enough-python-to-be-useful-argparse-e482e1764e05)
 
+### July 20, 2021
+
+Began working on the argument parser.
+
 __Related Issues__:
+* [Implement "help" command](https://github.com/eellak/gsoc2021-hashesDB/issues/13)
+* [Implement "help" command](https://github.com/eellak/gsoc2021-hashesDB/issues/13)
+* [Implement "help" command](https://github.com/eellak/gsoc2021-hashesDB/issues/13)
+* [Implement the argument parser](https://github.com/eellak/gsoc2021-hashesDB/issues/69)
 
 __Important Commits__:
+
+
+### July 21, 2021
+
+Wrote the argument parser
+
+__Related Issues__:
+* [Implement "version" command](https://github.com/eellak/gsoc2021-hashesDB/issues/10)
+* [Implement "help" command](https://github.com/eellak/gsoc2021-hashesDB/issues/13)
+* [Implement the argument parser](https://github.com/eellak/gsoc2021-hashesDB/issues/69)
+
+__Important Commits__:
+* [parser.py Initial upload](https://github.com/eellak/gsoc2021-hashesDB/pull/79/commits/88548a7a0564dfa2ced3507f51efae19a5f8a991)
+* [subcommands.py - Initial upload](https://github.com/eellak/gsoc2021-hashesDB/pull/79/commits/0593be76518f75aa6263376ec2c867f5afae71f0)
+
+### July 22, 2021
+
+Implemented 'hash-functions' and 'hash-is-available' commands
+
+__Related Issues__:
+* [Implement "hash-functions" command](https://github.com/eellak/gsoc2021-hashesDB/issues/70)
+* [Implement "hash-is-available" command](https://github.com/eellak/gsoc2021-hashesDB/issues/71)
+
+__Important Commits__:
+* [app.py - Added .hash_functions method to the App() class](https://github.com/eellak/gsoc2021-hashesDB/pull/75/commits/9f91595a2dd2f0e6f19086b66d6657400c1ffc11)
+* [db.py - Implemented hash-functions command](https://github.com/eellak/gsoc2021-hashesDB/pull/75/commits/1e335518f218a0d90751b8478ac6cf11c149e9df)
+* [app.py - Added .hash_is_available method to the App() class](https://github.com/eellak/gsoc2021-hashesDB/pull/76/commits/f138c1c5d1e724fbdc2f72a901c34815ae109704)
+* [db.py - Implemented hash-is-available command](https://github.com/eellak/gsoc2021-hashesDB/pull/76/commits/f138c1c5d1e724fbdc2f72a901c34815ae109704)
+
+### July 23, 2021
+
+__Related Issues__:
+* [Defining an App object with a parameter](https://github.com/eellak/gsoc2021-hashesDB/issues/72)
+
+__Important Commits__:
+* [Fixes issue #72](https://github.com/eellak/gsoc2021-hashesDB/pull/73/commits/be1d9db454bdd2dcc369688f3dbdf7b9a98a70e5)
