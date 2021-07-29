@@ -478,7 +478,10 @@ __Important Commits__:
 
 ### July 29, 2021
 
-__Related Issues__:
+Fixed issue #80
 
+__Related Issues__:
+* [Subcommands other than 'create' and 'use' should throw an error when applied to databases that do not exist ](https://github.com/eellak/gsoc2021-hashesDB/issues/80)
 
 __Important Commits__:
+* [Fixes issue #80](https://github.com/eellak/gsoc2021-hashesDB/pull/93/commits/41e0c9332e234be6ad8a39cfe441b6a81ecb5894)
