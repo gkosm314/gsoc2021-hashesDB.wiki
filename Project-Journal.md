@@ -441,3 +441,40 @@ __Related Issues__:
 * [Implement output in JSON format](https://github.com/eellak/gsoc2021-hashesDB/issues/32)
 * [Implement output in YAML format](https://github.com/eellak/gsoc2021-hashesDB/issues/33)
 * [Implement output in XML format](https://github.com/eellak/gsoc2021-hashesDB/issues/34)
+
+### July 27, 2021
+
+Worked on the `sql` command
+Worked on the `export` command
+
+__Related Issues__:
+* [Implement "sql" command](https://github.com/eellak/gsoc2021-hashesDB/issues/74)
+* [Implement "export" command](https://github.com/eellak/gsoc2021-hashesDB/issues/36)
+
+__Important Commits__:
+* [app.py - Added .sql_query() method](https://github.com/eellak/gsoc2021-hashesDB/pull/89/commits/5b59fb07c5365083650c8867b1547408519f6990)
+* [db.py - Implemented SQL query command](https://github.com/eellak/gsoc2021-hashesDB/pull/89/commits/2d90e30d6d360160dc429b725b893a8fe08f11a9)
+* [db.py - Implemented export commands](https://github.com/eellak/gsoc2021-hashesDB/pull/91/commits/74651ae1c22dd0ac0a4f2985fb47a744aaf93e5e)
+* [app.py - Added .export_db() method](https://github.com/eellak/gsoc2021-hashesDB/pull/91/commits/f3ba8f6b9acf72189cfac6dd965753255ff69c92)
+
+### July 28, 2021
+
+Worked on the REPL (interactive dialog)
+Fixed a bug in the `clear` command
+
+__Related Issues__:
+* [Implement REPL (interactive toplevel)](https://github.com/eellak/gsoc2021-hashesDB/issues/77)
+* ['clear' command should work independently of the database schema](https://github.com/eellak/gsoc2021-hashesDB/issues/88)
+
+__Important Commits__:
+* [parser.py - Added REPL support](https://github.com/eellak/gsoc2021-hashesDB/pull/92/commits/f37b11746879539126ce6c9dee166e67a0fec9b9)
+* [Renamed clear command to reset](https://github.com/eellak/gsoc2021-hashesDB/pull/90/commits/762efc76d49e83de9543344df32339c72c91f331)
+* [db.py - Changed implementation of reset](https://github.com/eellak/gsoc2021-hashesDB/pull/90/commits/7973f8a85ac8e83adc2f6c14057c2ce6692d2005)
+* [initialize_database.py - Added initialize_db_from_session_function](https://github.com/eellak/gsoc2021-hashesDB/pull/90/commits/113326c69d1a24a182846b6e232bbdbac05f44f6)
+
+### July 29, 2021
+
+__Related Issues__:
+
+
+__Important Commits__:
