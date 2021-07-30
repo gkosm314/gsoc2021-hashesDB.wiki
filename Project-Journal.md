@@ -488,7 +488,8 @@ __Important Commits__:
 
 ### July 30, 2021
 
-Fixed issue #80
+__Articles/documentation pages__:
+* [An Intro to Threading in Python](https://realpython.com/intro-to-python-threading/)
 
 __Related Issues__:
 
