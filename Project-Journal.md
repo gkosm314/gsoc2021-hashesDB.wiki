@@ -485,3 +485,12 @@ __Related Issues__:
 
 __Important Commits__:
 * [Fixes issue #80](https://github.com/eellak/gsoc2021-hashesDB/pull/93/commits/41e0c9332e234be6ad8a39cfe441b6a81ecb5894)
+
+### July 30, 2021
+
+Fixed issue #80
+
+__Related Issues__:
+
+
+__Important Commits__:
