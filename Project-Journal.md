@@ -492,7 +492,10 @@ __Articles/documentation pages__:
 * [An Intro to Threading in Python](https://realpython.com/intro-to-python-threading/)
 * [Speed Up Your Python Program With Concurrency](https://realpython.com/python-concurrency/)
 
-__Related Issues__:
+Worked on the `search` command
 
+__Related Issues__:
+* [Implement "search" command](https://github.com/eellak/gsoc2021-hashesDB/issues/39)
 
 __Important Commits__:
+
