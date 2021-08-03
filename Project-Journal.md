@@ -20,6 +20,7 @@ Sometimes the commits are submitted some days later than the day mentioned in th
 6. [Week 6](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-6)
 7. [Week 7](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-7)
 8. [Week 8](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-8)
+8. [Week 9](https://github.com/gkosm314/gsoc2021-hashesDB/wiki/Project-Journal#week-9)
 
 ## Week 1
 
@@ -510,6 +511,8 @@ __Related Issues__:
 * [Implement 'scan' command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
 * [Scan Gitlab links](https://github.com/eellak/gsoc2021-hashesDB/issues/61)
 
+## Week 7
+
 ### August 2, 2021
 
 Worked on the `scan` command (Local targets scanning)
@@ -518,7 +521,7 @@ __Related Issues__:
 * [Implement 'scan' command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
 * [Scan files locally](https://github.com/eellak/gsoc2021-hashesDB/issues/63)
 
-### August 2, 2021
+### August 3, 2021
 
 Worked on the `scan` command (Software Heritage ID support)
 
