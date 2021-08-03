@@ -511,7 +511,7 @@ __Related Issues__:
 * [Implement 'scan' command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
 * [Scan Gitlab links](https://github.com/eellak/gsoc2021-hashesDB/issues/61)
 
-## Week 7
+## Week 9
 
 ### August 2, 2021
 
