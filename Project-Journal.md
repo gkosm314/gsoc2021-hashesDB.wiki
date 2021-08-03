@@ -488,14 +488,39 @@ __Important Commits__:
 
 ### July 30, 2021
 
-__Articles/documentation pages__:
-* [An Intro to Threading in Python](https://realpython.com/intro-to-python-threading/)
-* [Speed Up Your Python Program With Concurrency](https://realpython.com/python-concurrency/)
-
 Worked on the `search` command
 
 __Related Issues__:
 * [Implement "search" command](https://github.com/eellak/gsoc2021-hashesDB/issues/39)
 
-__Important Commits__:
+### July 31, 2021
 
+Worked on the `scan` command (Github scanning)
+
+__Related Issues__:
+* [Implement 'scan' command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
+* [Scan Github links](https://github.com/eellak/gsoc2021-hashesDB/issues/60)
+
+### August 1, 2021
+
+Worked on the `scan` command (Gitlab scanning)
+Reused code written the previous day(31/7) by creating proper abstractions that allow more related features (e.g. support for Bitbucket) to be easily added in the future.
+
+__Related Issues__:
+* [Implement 'scan' command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
+* [Scan Gitlab links](https://github.com/eellak/gsoc2021-hashesDB/issues/61)
+
+### August 2, 2021
+
+Worked on the `scan` command (Local targets scanning)
+
+__Related Issues__:
+* [Implement 'scan' command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
+* [Scan files locally](https://github.com/eellak/gsoc2021-hashesDB/issues/63)
+
+### August 2, 2021
+
+Worked on the `scan` command (Software Heritage ID support)
+
+__Related Issues__:
+* [Implement 'scan' command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
