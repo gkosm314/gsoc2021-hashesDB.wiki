@@ -543,6 +543,52 @@ All the commits related to the scan command can be found in the following Pull R
 ## Week 10
 
 ### August 9, 2021
-### August 9, 2021
-### August 9, 2021
-### August 9, 2021
+
+Fixed bugs on scan command.
+
+__Related Issues__:
+* [HashObject.get_hash() won't work for shake_128 and shake_256 hashes](https://github.com/eellak/gsoc2021-hashesDB/issues/106)
+* [Close file in insert_hash() function after hash calculation](https://github.com/eellak/gsoc2021-hashesDB/issues/107)
+
+__Related Pull Requests__:
+* [Fix bugs of scan command](https://github.com/eellak/gsoc2021-hashesDB/pull/109)
+
+### August 10, 2021
+
+Worked on the compare command
+
+__Related Issues__:
+* [Implement 'compare' command](https://github.com/eellak/gsoc2021-hashesDB/issues/95)
+
+__Related Pull Requests__:
+* [compare command](https://github.com/eellak/gsoc2021-hashesDB/pull/104)
+
+### August 11, 2021
+
+Worked on the stats command
+
+__Related Issues__:
+* [Implement 'stats' command](https://github.com/eellak/gsoc2021-hashesDB/issues/15)
+
+__Related Pull Requests__:
+* [stats command](https://github.com/eellak/gsoc2021-hashesDB/pull/105)
+
+### August 12, 2021
+
+Worked on the search-duplicates command
+
+__Related Issues__:
+* [Implement 'search-duplicates' command](https://github.com/eellak/gsoc2021-hashesDB/issues/94)
+
+__Related Pull Requests__:
+* [search-duplicates command](https://github.com/eellak/gsoc2021-hashesDB/pull/110)
+
+### August 13, 2021
+
+Worked on the import command
+
+__Related Issues__:
+* [Implement "import" command](https://github.com/eellak/gsoc2021-hashesDB/issues/35)
+
+__Related Pull Requests__:
+* [import command](https://github.com/eellak/gsoc2021-hashesDB/pull/111)
