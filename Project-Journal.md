@@ -537,6 +537,12 @@ __Related Issues__:
 * [Implement 'scan' command](https://github.com/eellak/gsoc2021-hashesDB/issues/58)
 
 All the commits related to the scan command can be found in the following Pull Request:
+
 [ [PR] 'scan' command #100 ](https://github.com/eellak/gsoc2021-hashesDB/pull/100)
 
 ## Week 10
+
+### August 9, 2021
+### August 9, 2021
+### August 9, 2021
+### August 9, 2021
