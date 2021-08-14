@@ -592,3 +592,8 @@ __Related Issues__:
 
 __Related Pull Requests__:
 * [import command](https://github.com/eellak/gsoc2021-hashesDB/pull/111)
+
+
+### August 14, 2021
+
+Worked on a [wiki page](https://github.com/eellak/gsoc2021-hashesDB/wiki/Work-Product-Report-\-GSoC-2021) that presents my work for the final evaluation.
