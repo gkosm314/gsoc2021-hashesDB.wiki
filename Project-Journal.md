@@ -596,4 +596,13 @@ __Related Pull Requests__:
 
 ### August 14, 2021
 
-Worked on a [wiki page](https://github.com/eellak/gsoc2021-hashesDB/wiki/Work-Product-Report-\-GSoC-2021) that presents my work for the final evaluation.
+Worked on a [presentation](https://github.com/eellak/gsoc2021-hashesDB/wiki/hashesdb-presentation) that presents my work for the final evaluation.
+
+
+### August 15, 2021
+
+Worked on [user documenation](https://github.com/eellak/gsoc2021-hashesDB/wiki/hashesdb-Documentation).
+
+### August 16, 2021
+
+Wrote unit tests
