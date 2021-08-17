@@ -602,15 +602,3 @@ Worked on a [presentation](https://github.com/eellak/gsoc2021-hashesDB/wiki/hash
 ### August 15, 2021
 
 Worked on [user documenation](https://github.com/eellak/gsoc2021-hashesDB/wiki/hashesdb-Documentation).
-
-### August 16, 2021
-
-Wrote unit tests
-
-### August 17, 2021
-
-Wrote unit tests
-
-### August 18, 2021
-
-Wrote unit tests
