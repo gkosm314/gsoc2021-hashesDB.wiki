@@ -606,3 +606,11 @@ Worked on [user documenation](https://github.com/eellak/gsoc2021-hashesDB/wiki/h
 ### August 16, 2021
 
 Wrote unit tests
+
+### August 17, 2021
+
+Wrote unit tests
+
+### August 18, 2021
+
+Wrote unit tests
